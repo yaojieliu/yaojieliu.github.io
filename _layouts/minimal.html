@@ -10,11 +10,38 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&text=%E5%88%98%E8%80%80%E6%9D%B0&display=swap">
-  <link rel="stylesheet" href="/assets/css/minimal.css?v=5">
+  <link rel="stylesheet" href="/assets/css/minimal.css?v=6">
 </head>
 <body>
   <main class="container">
     {{ content }}
   </main>
+  <div class="lightbox" id="pub-lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged publication figure">
+    <div class="lightbox-frame">
+      <img id="pub-lightbox-img" src="" alt="">
+      <p class="lightbox-caption" id="pub-lightbox-cap"></p>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var lb = document.getElementById('pub-lightbox');
+      var lbImg = document.getElementById('pub-lightbox-img');
+      var lbCap = document.getElementById('pub-lightbox-cap');
+      document.querySelectorAll('.pub-thumb-wrap img').forEach(function (img) {
+        img.addEventListener('click', function () {
+          var row = img.closest('.pub-row');
+          var title = row ? row.querySelector('.pub-title') : null;
+          lbImg.src = img.src;
+          lbImg.alt = img.alt;
+          lbCap.textContent = title ? title.textContent : img.alt;
+          lb.hidden = false;
+        });
+      });
+      lb.addEventListener('click', function () { lb.hidden = true; lbImg.src = ''; });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !lb.hidden) { lb.hidden = true; lbImg.src = ''; }
+      });
+    })();
+  </script>
 </body>
 </html>

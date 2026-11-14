@@ -78,7 +78,7 @@ redirect_from:
   </div>
   <div class="spine-grid pub-list">
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/cvpr26-teaser.png" alt="AuditDM teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub01.png" alt="AuditDM teaser"></div>
       <div>
         <h3 class="pub-title">Differences That Matter: Auditing Models for Capability Gap Discovery and Rectification</h3>
         <p class="pub-authors">Qihao Liu, Chengzhi Mao, <span class="me">Yaojie Liu</span>, Alan Yuille, Wen-Sheng Chu</p>
@@ -87,7 +87,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/cvpr23-teaser.png" alt="SA-FAS teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub02.png" alt="SA-FAS teaser"></div>
       <div>
         <h3 class="pub-title">Rethinking Domain Generalization for Face Anti-spoofing: Separability and Alignment</h3>
         <p class="pub-authors">Yiyou Sun, <span class="me">Yaojie Liu</span>, Xiaoming Liu, Yixuan Li, Wen-Sheng Chu</p>
@@ -96,7 +96,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/BMVC_2022_teaser.png" alt="Blind Removal of Facial Foreign Shadows teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub03.png" alt="Blind Removal of Facial Foreign Shadows teaser"></div>
       <div>
         <h3 class="pub-title">Blind Removal of Facial Foreign Shadows</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Andrew Hou*, Xinyu Huang, Liu Ren, Xiaoming Liu</p>
@@ -105,7 +105,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/mdl_fas.jpeg" alt="Multi-domain Learning for Updating Face Anti-spoofing Models teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub04.png" alt="Multi-domain Learning for Updating Face Anti-spoofing Models teaser"></div>
       <div>
         <h3 class="pub-title">Multi-domain Learning for Updating Face Anti-spoofing Models</h3>
         <p class="pub-authors">Xiao Guo, <span class="me">Yaojie Liu</span>, Anil Jain, Xiaoming Liu</p>
@@ -114,7 +114,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/vit.png" alt="Adaptive Transformers for Robust Few-shot Cross-domain Face Anti-spoofing teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub05.png" alt="Adaptive Transformers for Robust Few-shot Cross-domain Face Anti-spoofing teaser"></div>
       <div>
         <h3 class="pub-title">Adaptive Transformers for Robust Few-shot Cross-domain Face Anti-spoofing</h3>
         <p class="pub-authors">Hsin-Ping Huang, Deqing Sun, <span class="me">Yaojie Liu</span>, Wen-Sheng Chu, Taihong Xiao, Jinwei Yuan, Hartwig Adam, Ming-Hsuan Yang</p>
@@ -123,7 +123,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/pscc.jpeg" alt="PSCC-Net teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub06.png" alt="PSCC-Net teaser"></div>
       <div>
         <h3 class="pub-title">PSCC-Net: Progressive Spatio-Channel Correlation Network for Image Manipulation Detection and Localization</h3>
         <p class="pub-authors">Xiaohong Liu, <span class="me">Yaojie Liu</span>, Jun Chen, Xiaoming Liu</p>
@@ -132,7 +132,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/pami20.png" alt="Spoof Trace Disentanglement teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub07.png" alt="Spoof Trace Disentanglement teaser"></div>
       <div>
         <h3 class="pub-title">Spoof Trace Disentanglement for Generic Face Anti-Spoofing</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>, Xiaoming Liu</p>
@@ -141,7 +141,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/eccv20.png" alt="On Disentangling Spoof Traces teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub08.png" alt="On Disentangling Spoof Traces teaser"></div>
       <div>
         <h3 class="pub-title">On Disentangling Spoof Traces for Generic Face Anti-Spoofing</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>, Joel Stehouwer, Xiaoming Liu</p>
@@ -150,7 +150,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/cvpr20.png" alt="Generic Object Sensor and Spoof Noise teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub09.png" alt="Generic Object Sensor and Spoof Noise teaser"></div>
       <div>
         <h3 class="pub-title">Generic Object Sensor and Spoof Noise Classification, Modeling, and Synthesis</h3>
         <p class="pub-authors">Joel Stehouwer, Amin Jourabloo, <span class="me">Yaojie Liu</span>, Xiaoming Liu</p>
@@ -159,7 +159,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/files/caption_cvpr19.png" alt="Deep Tree Learning for Zero-shot Face Anti-Spoofing teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub10.png" alt="Deep Tree Learning for Zero-shot Face Anti-Spoofing teaser"></div>
       <div>
         <h3 class="pub-title">Deep Tree Learning for Zero-shot Face Anti-Spoofing</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>, Joel Stehouwer, Amin Jourabloo, Xiaoming Liu</p>
@@ -168,7 +168,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/files/caption_eccv18.png" alt="Face De-Spoofing teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub11.png" alt="Face De-Spoofing teaser"></div>
       <div>
         <h3 class="pub-title">Face De-Spoofing: Anti-Spoofing via Noise Modeling</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Amin Jourabloo*, Xiaoming Liu</p>
@@ -177,7 +177,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/files/caption_cvpr18.png" alt="Learning Deep Models for Face Anti-Spoofing teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub12.png" alt="Learning Deep Models for Face Anti-Spoofing teaser"></div>
       <div>
         <h3 class="pub-title">Learning Deep Models for Face Anti-Spoofing: Binary or Auxiliary Supervision</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Amin Jourabloo*, Xiaoming Liu</p>
@@ -186,7 +186,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/files/caption_iccvw17.png" alt="Dense Face Alignment teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub13.png" alt="Dense Face Alignment teaser"></div>
       <div>
         <h3 class="pub-title">Dense Face Alignment</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>, Amin Jourabloo, William Ren, Xiaoming Liu</p>
@@ -195,7 +195,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/files/caption_ijcb17.png" alt="Face Anti-Spoofing Using Patch and Depth-Based CNNs teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub14.png" alt="Face Anti-Spoofing Using Patch and Depth-Based CNNs teaser"></div>
       <div>
         <h3 class="pub-title">Face Anti-Spoofing Using Patch and Depth-Based CNNs</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Yousef Atoum*, Amin Jourabloo*, Xiaoming Liu</p>
@@ -204,7 +204,7 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/files/caption_eccvw16.png" alt="Fast and Precise Face Alignment teaser"></div>
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub15.png" alt="Fast and Precise Face Alignment teaser"></div>
       <div>
         <h3 class="pub-title">Fast and Precise Face Alignment and 3D Shape Reconstruction from a Single 2D Image</h3>
         <p class="pub-authors">Ruiqi Zhao, Yan Wang, C. Fabian Benitez-Quiroz, <span class="me">Yaojie Liu</span>, Aleix M. Martinez</p>
