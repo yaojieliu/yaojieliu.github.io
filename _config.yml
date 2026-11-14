@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : ""
-title_separator          : "Yaojie Liu"
+title                    : "Yaojie Liu"
+title_separator          : "-"
 name                     : &name "Yaojie Liu"
-description              : &description "personal description"
+description              : &description "Senior Research Scientist & Tech Lead at Google"
 url                      : https://yaojieliu.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -81,8 +81,8 @@ analytics:
 # Site Author
 author:
   name             : "Yaojie Liu 刘耀杰"
-  avatar           : "newface.jpg"
-  bio              : "Research Scientist, Tech Lead @ Google"
+  avatar           : "profile-deer.jpg"
+  bio              : "Senior Research Scientist, Tech Lead @ Google"
   location         : "Mountain View, CA"
   employer         :
   pubmed           : 
@@ -256,7 +256,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Detroit # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone                 : America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins

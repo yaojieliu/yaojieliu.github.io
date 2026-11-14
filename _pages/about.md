@@ -1,347 +1,265 @@
 ---
+layout: minimal
 permalink: /
-title: ""
-excerpt: "About me"
-author_profile: true
-redirect_from: 
+title: "Yaojie Liu"
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a senior research scientist at Google. My research is on CV/ML, with particular interests in face, biometrics, out-of-distribution (OOD), domain adaptation/generalization, XAI, vision and language, mobile vision. I got my Ph.D. at [Michigan State University](http://www.cse.msu.edu/), where I was fortunate to work with [Prof. Xiaoming Liu](http://www.cse.msu.edu/~liuxm/index2.html) at [Computer Vision Lab (CVLAB)](http://cvlab.cse.msu.edu/). I got my M.S. from [Ohio State Univeristy](https://www.osu.edu/) and B.E. from [University of Electronic Science and Technology of China](https://www.uestc.edu.cn/). 
-
-<!--
-During 2015-2016, I worked in [Computational Biology and Cognitive Science Lab (CBCSL)](http://cbcsl.ece.ohio-state.edu/) advised by [Prof. Aleix Martinez](http://www2.ece.ohio-state.edu/~martinez/). 
-In 2019 summer, I worked with [Dr. Barry Theobald](https://scholar.google.com/citations?user=DNrQd3IAAAAJ&hl=en) as a research intern at [Apple](https://jobs.apple.com/en-us/details/200105314/ai-research-machine-learning-researcher).
-In 2020, I joined [Bosch Research](https://www.bosch.us/our-company/bosch-in-the-usa/sunnyvale/) as a summer intern, working with [Dr. Xinyu Huang](https://scholar.google.com/citations?user=cL4bNBwAAAAJ&hl=en) and [Dr. Liu Ren](https://sites.google.com/site/liurenshomepage/).
---> 
-
-News
-======
-* [2023/02/27] &nbsp; Our paper "Rethinking Domain Generalization for Face Anti-spoofing: Separability and Alignment" is accepted by CVPR 2023. The code will be released soon!
-* [2022/12/19] &nbsp; I’m proud to ship Google's Face Unlock on Pixel 7 / Pixel 7 Pro.
-* [2022/10/25] &nbsp; I’m selected as ECCV 2022 Outstanding Reviewer.
-* [2022/10/03] &nbsp; One paper is accepted in BMVC 2022.
-* [2022/07/27] &nbsp; I will serve as an Area Chair for BMVC 2022.
-* [2022/07/10] &nbsp; Our paper "Adaptive Transformers for Robust Few-shot Cross-domain Face Anti-spoofing" is accepted by ECCV 2022 as poster paper. The code will be released soon!
-* [2022/07/10] &nbsp; Our paper "Multi-domain Learning for Updating Face Anti-spoofing Models" is accepted by ECCV 2022 as oral paper. The code will be released soon!
-* [2022/05/10] &nbsp; Our paper "Spoof Trace Disentanglement for Generic Face Anti-Spoofing" is accepted by TPAMI. The code will be released soon!
-* [2021/06/18] &nbsp; I'm interviewed by IEEE Biometrics Council Newsletter [[link](http://ieee-biometrics.org/images/pdf/Vol38-Newsletter.pdf)].
-* [2021/06/18] &nbsp; I'm selected as CVPR 2021 Outstanding Reviewer.
-
-<br/>
-
-<!--
-Research Highlights
-======
-<iframe src="https://www.youtube.com/embed/K5_VnSci9uE" 
-    width="200" 
-    frameborder="0" 
-    allowfullscreen>
-</iframe>
-
-<br/>
-
-<iframe src="https://www.youtube.com/embed/b3gUwkJJuRs" 
-    width="400" 
-    height="225"
-    frameborder="0" 
-    allowfullscreen>
-</iframe>
-
-<br/>
---> 
-
-Research
-======
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="https://yaojieliu.github.io/images/cvpr23-teaser.png?raw=true">  
+<nav class="topnav topnav--home" aria-label="Primary navigation">
+  <div class="topnav-links">
+    <a href="#research-interests">Interests</a>
+    <a href="#publications">Publications</a>
+    <a href="#mentoring">Mentoring</a>
+    <a href="/files/YaojieCV.pdf">CV</a>
   </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Rethinking Domain Generalization for Face Anti-spoofing: Separability and Alignment</strong><br/>
-      Yiyou Sun, <u>Yaojie Liu</u>, Xiaoming Liu, Yixuan Li, Wen-Sheng Chu<br/>
-      Computer Vision and Pattern Recognition (CVPR'23), 2023.<br/>
-      [<a href="https://arxiv.org/abs/2303.13662">PDF</a>]
-      [<a href="https://github.com/sunyiyou/SAFAS">Code</a>]
-      [<a href="https://yaojieliu.github.io/images/22436.png?raw=true">Poster</a>]
+</nav>
+
+<header class="hero">
+  <div class="hero-text">
+    <h1>Yaojie Liu <span class="cn-name">刘耀杰</span></h1>
+    <p class="hero-role">
+      <span>Senior Research Scientist &amp; Tech Lead</span>
+      <span class="role-sep">·</span>
+      <span class="google-inline">
+        <svg class="google-icon" viewBox="0 0 48 48" aria-hidden="true">
+          <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+          <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+          <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+          <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+        </svg>
+        <span>Google</span>
+      </span>
     </p>
+    <div class="hero-bio">
+      <p>I lead research and model launches at <strong>Google</strong> at the intersection of multimodal foundation models and biometric security, including shipping <strong>Class 3 Face Unlock</strong> across the <strong>Pixel 6–11</strong> ecosystem as well as authentication models for <strong>Android</strong> and <strong>YouTube User Verification</strong>.</p>
+      <p>Prior to Google, I received my Ph.D. in Computer Science from <a href="http://www.cse.msu.edu/">Michigan State University</a>, advised by <a href="http://www.cse.msu.edu/~liuxm/index2.html">Prof. Xiaoming Liu</a> at the <a href="http://cvlab.cse.msu.edu/">Computer Vision Lab</a>. Before that, I earned my M.S. from <a href="https://www.osu.edu/">The Ohio State University</a> (advised by <a href="https://scholar.google.com/citations?user=N2p527EAAAAJ&amp;hl=en">Prof. Aleix Martinez</a>) and my B.E. from <a href="https://www.uestc.edu.cn/">UESTC</a>.</p>
+    </div>
+    <div class="hero-links">
+      <a href="mailto:yjliu0414@gmail.com">Email</a>
+      <span>/</span>
+      <a href="https://scholar.google.com/citations?user=4YsfLPIAAAAJ&amp;hl=en">Google Scholar</a>
+      <span>/</span>
+      <a href="https://github.com/yaojieliu">GitHub</a>
+      <span>/</span>
+      <a href="https://www.linkedin.com/in/yaojie-liu-505008a6">LinkedIn</a>
+      <span>/</span>
+      <a href="/files/YaojieCV.pdf">CV</a>
+    </div>
   </div>
-</div>
+  <img class="hero-photo" src="/images/profile-deer.jpg" alt="Yaojie Liu">
+</header>
 
-___
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="https://yaojieliu.github.io/images/BMVC_2022_teaser.png?raw=true">  
+<section aria-labelledby="research-interests-heading">
+  <div class="section-head" id="research-interests">
+    <h2 id="research-interests-heading">Research Interests</h2>
   </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Blind Removal of Facial Foreign Shadows</strong><br/>
-      <u>Yaojie Liu*</u>, Andrew Hou*, Xinyu Huang, Liu Ren, Xiaoming Liu<br/>
-      British Machine Vision Conference (BMVC'22), 2022. <br/>
-      [<a href="http://cvlab.cse.msu.edu/pdfs/Liu_Hou_Huang_Ren_Liu_BMVC2022.pdf">PDF</a>]
-      [<a href="https://andrewhou1.github.io/SFW_video_BMVC2022_all.mp4">Demo</a>]
-      [<a href="https://andrewhou1.github.io/0088_video.mp4">Demo</a>]
-      [<a href="https://github.com/andrewhou1/BlindShadowRemoval">Code</a>]
-    </p>
+  <div class="spine-grid interest-list">
+    <div class="spine-row">
+      <div class="spine-label">Multimodal LLMs</div>
+      <div class="spine-value">Visual Reasoning · Post-Training · Knowledge Distillation &amp; Auditing · Agentic AI</div>
+    </div>
+    <div class="spine-row">
+      <div class="spine-label">Face &amp; Biometrics</div>
+      <div class="spine-value">Face Foundation Models · Presentation Attack Detection · On-Device Authentication</div>
+    </div>
+    <div class="spine-row">
+      <div class="spine-label">Robustness &amp; XAI</div>
+      <div class="spine-value">Domain Generalization · Out-of-Distribution (OOD) · Model Explainability</div>
+    </div>
   </div>
-</div>
+</section>
 
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="https://yaojieliu.github.io/images/mdl_fas.jpeg?raw=true">  
+<section aria-labelledby="publications-heading">
+  <div class="section-head" id="publications">
+    <h2 id="publications-heading">Publications</h2>
+    <span class="section-note">* equal contribution · 3,900+ citations on <a href="https://scholar.google.com/citations?user=4YsfLPIAAAAJ&amp;hl=en">Google Scholar</a></span>
   </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Multi-domain Learning for Updating Face Anti-spoofing Models</strong><br/>
-      Xiao Guo, <u>Yaojie Liu</u>, Anil Jain, Xiaoming Liu<br/>
-      European Conference on Computer Vision (ECCV'22), 2022. (<font color="red">Oral</font>)<br/>
-      [<a href="http://cvlab.cse.msu.edu/pdfs/guo_liu_jain_liu_eccv2022.pdf">PDF</a>]
-      [<a href="http://cvlab.cse.msu.edu/pdfs/guo_liu_jain_liu_eccv2022_supp.pdf">Supp</a>]
-      [<a href="https://github.com/CHELSEA234/Multi-domain-learning-FAS">Code</a>]
-    </p>
+  <div class="spine-grid pub-list">
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/cvpr26-teaser.png" alt="AuditDM teaser"></div>
+      <div>
+        <h3 class="pub-title">Differences That Matter: Auditing Models for Capability Gap Discovery and Rectification</h3>
+        <p class="pub-authors">Qihao Liu, Chengzhi Mao, <span class="me">Yaojie Liu</span>, Alan Yuille, Wen-Sheng Chu</p>
+        <p class="pub-venue">CVPR 2026 · <span class="pub-award">Highlight (Top 3%)</span></p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2512.16921">PDF</a> / <a href="https://auditdm.github.io/">Project</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/cvpr23-teaser.png" alt="SA-FAS teaser"></div>
+      <div>
+        <h3 class="pub-title">Rethinking Domain Generalization for Face Anti-spoofing: Separability and Alignment</h3>
+        <p class="pub-authors">Yiyou Sun, <span class="me">Yaojie Liu</span>, Xiaoming Liu, Yixuan Li, Wen-Sheng Chu</p>
+        <p class="pub-venue">CVPR 2023</p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2303.13662">PDF</a> / <a href="https://github.com/sunyiyou/SAFAS">Code</a> / <a href="/images/22436.png">Poster</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/BMVC_2022_teaser.png" alt="Blind Removal of Facial Foreign Shadows teaser"></div>
+      <div>
+        <h3 class="pub-title">Blind Removal of Facial Foreign Shadows</h3>
+        <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Andrew Hou*, Xinyu Huang, Liu Ren, Xiaoming Liu</p>
+        <p class="pub-venue">BMVC 2022</p>
+        <div class="pub-links"><a href="http://cvlab.cse.msu.edu/pdfs/Liu_Hou_Huang_Ren_Liu_BMVC2022.pdf">PDF</a> / <a href="https://andrewhou1.github.io/SFW_video_BMVC2022_all.mp4">Demo 1</a> / <a href="https://andrewhou1.github.io/0088_video.mp4">Demo 2</a> / <a href="https://github.com/andrewhou1/BlindShadowRemoval">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/mdl_fas.jpeg" alt="Multi-domain Learning for Updating Face Anti-spoofing Models teaser"></div>
+      <div>
+        <h3 class="pub-title">Multi-domain Learning for Updating Face Anti-spoofing Models</h3>
+        <p class="pub-authors">Xiao Guo, <span class="me">Yaojie Liu</span>, Anil Jain, Xiaoming Liu</p>
+        <p class="pub-venue">ECCV 2022 · <span class="pub-award">Oral (Top 2.7%)</span></p>
+        <div class="pub-links"><a href="http://cvlab.cse.msu.edu/pdfs/guo_liu_jain_liu_eccv2022.pdf">PDF</a> / <a href="http://cvlab.cse.msu.edu/pdfs/guo_liu_jain_liu_eccv2022_supp.pdf">Supp</a> / <a href="https://github.com/CHELSEA234/Multi-domain-learning-FAS">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/vit.png" alt="Adaptive Transformers for Robust Few-shot Cross-domain Face Anti-spoofing teaser"></div>
+      <div>
+        <h3 class="pub-title">Adaptive Transformers for Robust Few-shot Cross-domain Face Anti-spoofing</h3>
+        <p class="pub-authors">Hsin-Ping Huang, Deqing Sun, <span class="me">Yaojie Liu</span>, Wen-Sheng Chu, Taihong Xiao, Jinwei Yuan, Hartwig Adam, Ming-Hsuan Yang</p>
+        <p class="pub-venue">ECCV 2022</p>
+        <div class="pub-links"><a href="https://arxiv.org/pdf/2203.12175.pdf">PDF</a> / <a href="https://github.com/hhsinping/few_shot_fas">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/pscc.jpeg" alt="PSCC-Net teaser"></div>
+      <div>
+        <h3 class="pub-title">PSCC-Net: Progressive Spatio-Channel Correlation Network for Image Manipulation Detection and Localization</h3>
+        <p class="pub-authors">Xiaohong Liu, <span class="me">Yaojie Liu</span>, Jun Chen, Xiaoming Liu</p>
+        <p class="pub-venue">IEEE TCSVT, 2022</p>
+        <div class="pub-links"><a href="https://arxiv.org/pdf/2103.10596.pdf">PDF</a> / <a href="https://github.com/proteus1991/PSCC-Net">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/pami20.png" alt="Spoof Trace Disentanglement teaser"></div>
+      <div>
+        <h3 class="pub-title">Spoof Trace Disentanglement for Generic Face Anti-Spoofing</h3>
+        <p class="pub-authors"><span class="me">Yaojie Liu</span>, Xiaoming Liu</p>
+        <p class="pub-venue">IEEE TPAMI, 2022</p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2012.05185">PDF</a> / <a href="http://cvlab.cse.msu.edu/project-face-anti.html">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/eccv20.png" alt="On Disentangling Spoof Traces teaser"></div>
+      <div>
+        <h3 class="pub-title">On Disentangling Spoof Traces for Generic Face Anti-Spoofing</h3>
+        <p class="pub-authors"><span class="me">Yaojie Liu</span>, Joel Stehouwer, Xiaoming Liu</p>
+        <p class="pub-venue">ECCV 2020</p>
+        <div class="pub-links"><a href="https://arxiv.org/pdf/2007.09273.pdf">PDF</a> / <a href="https://github.com/yaojieliu/ECCV20-STDN">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/cvpr20.png" alt="Generic Object Sensor and Spoof Noise teaser"></div>
+      <div>
+        <h3 class="pub-title">Generic Object Sensor and Spoof Noise Classification, Modeling, and Synthesis</h3>
+        <p class="pub-authors">Joel Stehouwer, Amin Jourabloo, <span class="me">Yaojie Liu</span>, Xiaoming Liu</p>
+        <p class="pub-venue">CVPR 2020</p>
+        <div class="pub-links"><a href="http://cvlab.cse.msu.edu/pdfs/stehouwer_jourabloo_liu_liu_cvpr2020.pdf">PDF</a> / <a href="http://cvlab.cse.msu.edu/goset-generic-object-dataset.html">Dataset</a> / <a href="https://github.com/JStehouwer/GOAS_CVPR2020">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/files/caption_cvpr19.png" alt="Deep Tree Learning for Zero-shot Face Anti-Spoofing teaser"></div>
+      <div>
+        <h3 class="pub-title">Deep Tree Learning for Zero-shot Face Anti-Spoofing</h3>
+        <p class="pub-authors"><span class="me">Yaojie Liu</span>, Joel Stehouwer, Amin Jourabloo, Xiaoming Liu</p>
+        <p class="pub-venue">CVPR 2019 · <span class="pub-award">Oral (Top 5.6%), Best Paper Finalist (Top 0.9%)</span></p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/1904.02860">PDF</a> / <a href="/files/cvpr19.pdf">Poster</a> / <a href="http://cvlab.cse.msu.edu/siw-m-spoof-in-the-wild-with-multiple-attacks-database.html">Dataset</a> / <a href="https://github.com/yaojieliu/CVPR2019-DeepTreeLearningForZeroShotFaceAntispoofing">Code</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/files/caption_eccv18.png" alt="Face De-Spoofing teaser"></div>
+      <div>
+        <h3 class="pub-title">Face De-Spoofing: Anti-Spoofing via Noise Modeling</h3>
+        <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Amin Jourabloo*, Xiaoming Liu</p>
+        <p class="pub-venue">ECCV 2018</p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/1807.09968">PDF</a> / <a href="/files/eccv18.pdf">Poster</a> / <a href="https://github.com/yaojieliu/ECCV2018-FaceDeSpoofing">Code+Model</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/files/caption_cvpr18.png" alt="Learning Deep Models for Face Anti-Spoofing teaser"></div>
+      <div>
+        <h3 class="pub-title">Learning Deep Models for Face Anti-Spoofing: Binary or Auxiliary Supervision</h3>
+        <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Amin Jourabloo*, Xiaoming Liu</p>
+        <p class="pub-venue">CVPR 2018 · <span class="pub-award">CVPR Demo</span></p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/1803.11097">PDF</a> / <a href="/files/cvpr18.pdf">Poster</a> / <a href="http://cvlab.cse.msu.edu/siw-spoof-in-the-wild-database.html">Dataset</a> / <a href="http://cvlab.cse.msu.edu/project-face-anti.html">Demo</a> / <a href="https://msutoday.msu.edu/feature/2018/unlocking-new-possibilities-for-biometrics">News</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/files/caption_iccvw17.png" alt="Dense Face Alignment teaser"></div>
+      <div>
+        <h3 class="pub-title">Dense Face Alignment</h3>
+        <p class="pub-authors"><span class="me">Yaojie Liu</span>, Amin Jourabloo, William Ren, Xiaoming Liu</p>
+        <p class="pub-venue">ICCV Workshop (AMFG), 2017</p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/1709.01442">PDF</a> / <a href="/files/iccvw17.pdf">Poster</a> / <a href="https://github.com/yaojieliu/ICCVW2017-DenseFaceAlignment">Code</a> / <a href="https://youtu.be/GjwpvHKHf9U">Demo</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/files/caption_ijcb17.png" alt="Face Anti-Spoofing Using Patch and Depth-Based CNNs teaser"></div>
+      <div>
+        <h3 class="pub-title">Face Anti-Spoofing Using Patch and Depth-Based CNNs</h3>
+        <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Yousef Atoum*, Amin Jourabloo*, Xiaoming Liu</p>
+        <p class="pub-venue">IJCB 2017</p>
+        <div class="pub-links"><a href="http://cvlab.cse.msu.edu/pdfs/FaceAntiSpoofingUsingPatchandDepthBasedCNNs.pdf">PDF</a> / <a href="/files/ijcb17.pdf">Poster</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/files/caption_eccvw16.png" alt="Fast and Precise Face Alignment teaser"></div>
+      <div>
+        <h3 class="pub-title">Fast and Precise Face Alignment and 3D Shape Reconstruction from a Single 2D Image</h3>
+        <p class="pub-authors">Ruiqi Zhao, Yan Wang, C. Fabian Benitez-Quiroz, <span class="me">Yaojie Liu</span>, Aleix M. Martinez</p>
+        <p class="pub-venue">ECCV Workshop, 2016</p>
+        <div class="pub-links"><a href="https://www.researchgate.net/publication/307513080_Fast_and_Precise_Face_Alignment_and_3D_Shape_Reconstruction_from_a_Single_2D_Image">PDF</a></div>
+      </div>
+    </article>
   </div>
-</div>
+</section>
 
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="https://yaojieliu.github.io/images/vit.png?raw=true">  
+<section aria-labelledby="mentoring-heading">
+  <div class="section-head" id="mentoring">
+    <h2 id="mentoring-heading">Mentoring</h2>
   </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Adaptive Transformers for Robust Few-shot Cross-domain Face Anti-spoofing</strong><br/>
-      Hsin-Ping Huang, Deqing Sun, <u>Yaojie Liu</u>, Wen-Sheng Chu, Taihong Xiao, Jinwei Yuan, Hartwig Adam, Ming-Hsuan Yang<br/>
-      European Conference on Computer Vision (ECCV'22), 2022.<br/>
-      [<a href="https://arxiv.org/pdf/2203.12175.pdf">PDF</a>]
-      [<a href="https://github.com/hhsinping/few_shot_fas">Code</a>]
-    </p>
+  <div class="spine-grid mentoring-block">
+    <div class="spine-row">
+      <div class="spine-label">Google<span class="spine-sub">2021 – Present</span></div>
+      <ul class="mentee-list">
+        <li><a href="https://wangf3014.github.io/home/">Feng Wang</a> <span class="mentee-meta">— Johns Hopkins University · Summer 2026 – Fall 2026</span></li>
+        <li><a href="https://www.cs.rutgers.edu/people/graduate-students/details/zirui-zhang">Zirui Zhang</a> <span class="mentee-meta">— Rutgers University · Summer 2026 – Fall 2026</span></li>
+        <li><a href="https://schuture.github.io/">Yixiong Chen</a> <span class="mentee-meta">— Johns Hopkins University · Summer 2026 – Fall 2026, Co-host</span></li>
+        <li><a href="https://baiyu-su.github.io/">Baiyu Su</a> <span class="mentee-meta">— UT Austin · Summer 2025 – Fall 2025</span></li>
+        <li><a href="https://qihao067.github.io/">Qihao Liu</a> <span class="mentee-meta">— Johns Hopkins University · Summer 2025 – Fall 2025</span></li>
+        <li><a href="https://myhakureimu.github.io/">Ziqian Lin</a> <span class="mentee-meta">— University of Wisconsin–Madison · Summer 2024 – Fall 2024</span></li>
+        <li><a href="https://azshue.github.io/">Manli Shu</a> <span class="mentee-meta">— University of Maryland, College Park · Summer 2023 – Fall 2023</span></li>
+        <li><a href="https://sunyiyou.github.io/">Yiyou Sun</a> <span class="mentee-meta">— University of Wisconsin–Madison · Summer 2022 – Fall 2022</span></li>
+        <li><a href="https://www.linkedin.com/in/steven-grosz-317076107/">Steven Grosz</a> <span class="mentee-meta">— Michigan State University · Summer 2021 – Fall 2021, Co-host</span></li>
+        <li><a href="https://hhsinping.github.io/">Hsin-Ping Huang</a> <span class="mentee-meta">— UC Merced · Summer 2021 – Fall 2021, Co-host</span></li>
+      </ul>
+    </div>
+    <div class="spine-row">
+      <div class="spine-label">Michigan State<span class="spine-sub">2016 – 2021</span></div>
+      <ul class="mentee-list">
+        <li><a href="https://chelsea234.github.io/website/">Xiao Guo</a> <span class="mentee-meta">— Michigan State University · Summer 2021 – Fall 2021</span></li>
+        <li><a href="https://jhc.sjtu.edu.cn/~xiaohongliu/">Xiaohong Liu</a> <span class="mentee-meta">— McMaster University · Summer 2020 – Fall 2020</span></li>
+        <li><a href="https://zxh009123.github.io/">Xiaohan Zhang</a> <span class="mentee-meta">— Michigan State University · Fall 2016 – Spring 2017</span></li>
+        <li>William Ren <span class="mentee-meta">— Monta Vista High School · Summer 2016, Summer 2017</span></li>
+      </ul>
+    </div>
   </div>
-</div>
+</section>
 
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="https://yaojieliu.github.io/images/pscc.jpeg?raw=true">  
+<section aria-labelledby="personal-heading">
+  <div class="section-head" id="personal">
+    <h2 id="personal-heading">Personal</h2>
   </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>PSCC-Net: Progressive Spatio-Channel Correlation Network for Image Manipulation Detection and Localization</strong><br/>
-      Xiaohong Liu, <u>Yaojie Liu</u>, Jun Chen, Xiaoming Liu<br/>
-      IEEE Transactions on Circuits and Systems for Video Technology, 2022.<br/>
-      [<a href="https://arxiv.org/pdf/2103.10596.pdf">PDF</a>]
-      [<a href="https://github.com/proteus1991/PSCC-Net">Code</a>]
-    </p>
+  <div class="spine-grid">
+    <div class="spine-row">
+      <div class="spine-label">Beyond Research</div>
+      <div class="spine-value">USPSA, Snowboarding, Brazilian Jiu-Jitsu (purple belt), Cooking, and Traveling.</div>
+    </div>
   </div>
-</div>
+</section>
 
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="https://yaojieliu.github.io/images/pami20.png?raw=true">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Spoof Trace Disentanglement for Generic Face Anti-Spoofing</strong><br/>
-      <u>Yaojie Liu</u>, Xiaoming Liu<br/>
-      IEEE Transactions on Pattern Analysis and Machine Intelligence (PAMI), 2022.<br/>
-      [<a href="https://arxiv.org/abs/2012.05185">PDF</a>]
-      [<a href="http://cvlab.cse.msu.edu/project-face-anti.html">Code</a>]
-    </p>
-  </div>
-</div>
-
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="https://yaojieliu.github.io/images/eccv20.png?raw=true">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>On Disentangling Spoof Traces for Generic Face Anti-Spoofing</strong><br/>
-      <u>Yaojie Liu</u>, Joel Stehouwer, Xiaoming Liu<br/>
-      European Conference on Computer Vision (ECCV'20), 2020.<br/>
-      [<a href="https://arxiv.org/pdf/2007.09273.pdf">PDF</a>]
-      [<a href="https://github.com/yaojieliu/ECCV20-STDN">Code</a>]
-    </p>
-  </div>
-</div>
-
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="https://yaojieliu.github.io/images/cvpr20.png?raw=true">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Generic Object Sensor and Spoof Noise Classification, Modeling, and Synthesis</strong><br/>
-      Joel Stehouwer, Amin Jourabloo, <u>Yaojie Liu</u>, Xiaoming Liu<br/>
-      Computer Vision and Pattern Recognition (CVPR'20), 2020.<br/>
-     [<a href="http://cvlab.cse.msu.edu/pdfs/stehouwer_jourabloo_liu_liu_cvpr2020.pdf">PDF</a>]
-     [<a href="http://cvlab.cse.msu.edu/goset-generic-object-dataset.html">Dataset</a>]
-    </p>
-  </div>
-</div>
-
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="http://www.cse.msu.edu/~liuyaoj1/images/square/caption_cvpr19.png">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Deep Tree Learning for Zero-shot Face Anti-Spoofing</strong><br/>
-      <u>Yaojie Liu</u>, Joel Stehouwer, Amin Jourabloo, Xiaoming Liu<br/>
-      Computer Vision and Pattern Recognition (CVPR'19), 2019. (<font color="red">Oral, Best Paper Finalist</font>)<br/>
-     [<a href="https://arxiv.org/abs/1904.02860">PDF</a>][<a href="https://yaojieliu.github.io/files/cvpr19.pdf">Poster</a>][<a href="http://cvlab.cse.msu.edu/siw-m-spoof-in-the-wild-with-multiple-attacks-database.html">Dataset</a>][<a href="https://github.com/yaojieliu/CVPR2019-DeepTreeLearningForZeroShotFaceAntispoofing">Code</a>]
-    </p>
-  </div>
-</div>
-
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="http://www.cse.msu.edu/~liuyaoj1/images/square/caption_eccv18.png">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Face De-Spoofing: Anti-Spoofing via Noise Modeling</strong><br/>
-      <u>Yaojie Liu*</u>, Amin Jourabloo*, Xiaoming Liu <br/>
-      European Conference on Computer Vision (ECCV'18), 2018 <br/> 
-     [<a href="https://arxiv.org/abs/1807.09968">PDF</a>][<a href="https://yaojieliu.github.io/files/eccv18.pdf">Poster</a>][<a href="https://github.com/yaojieliu/ECCV2018-FaceDeSpoofing">Code+Model</a>]
-    </p>
-  </div>
-</div>
-
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="http://www.cse.msu.edu/~liuyaoj1/images/square/caption_cvpr18.png">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Learning Deep Models for Face Anti-Spoofing: Binary or Auxiliary Supervision</strong><br/>
-      <u>Yaojie Liu*</u>, Amin Jourabloo*, Xiaoming Liu<br/>
-      Computer Vision and Pattern Recognition (CVPR'18), 2018.(<font color="red">exhibit @CVPR Demo</font>) <br/>
-     [<a href="https://arxiv.org/abs/1803.11097">PDF</a>][<a href="https://yaojieliu.github.io/files/cvpr18.pdf">Poster</a>][<a href="http://cvlab.cse.msu.edu/siw-spoof-in-the-wild-database.html">Dataset</a>][<a href="http://cvlab.cse.msu.edu/project-face-anti.html">Demo</a>][<a href="https://msutoday.msu.edu/feature/2018/unlocking-new-possibilities-for-biometrics">News</a>]
-    </p>
-  </div>
-</div>
-
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="http://www.cse.msu.edu/~liuyaoj1/images/square/caption_iccvw17.png">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Dense Face Alignment</strong><br/>
-      <u>Yaojie Liu</u>, Amin Jourabloo, William Ren, Xiaoming Liu<br/>
-      International Conference on Computer Vision (ICCVW'17) Workshops (AMFG), 2017<br/> 
-     [<a href="https://arxiv.org/abs/1709.01442">PDF</a>][<a href="https://yaojieliu.github.io//files/iccvw17.pdf">Poster</a>][<a href="https://github.com/yaojieliu/ICCVW2017-DenseFaceAlignment">Code</a>][<a href="https://youtu.be/GjwpvHKHf9U">Demo</a>]
-    </p>
-  </div>
-</div>
-
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="http://www.cse.msu.edu/~liuyaoj1/images/square/caption_ijcb17.png">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Face Anti-Spoofing Using Patch and Depth-Based CNNs</strong><br/>
-      <u>Yaojie Liu*</u>, Yousef Atoum*, Amin Jourabloo*, Xiaoming Liu<br/>
-      International Joint Conference on Biometrics (IJCB'17), 2017<br/> 
-     [<a href="http://cvlab.cse.msu.edu/pdfs/FaceAntiSpoofingUsingPatchandDepthBasedCNNs.pdf">PDF</a>][<a href="https://yaojieliu.github.io/files/ijcb17.pdf">Poster</a>]
-    </p>
-  </div>
-</div>
-
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="http://www.cse.msu.edu/~liuyaoj1/images/square/caption_eccvw16.png">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Fast and Precise Face Alignment and 3D Shape Reconstruction from a Single 2D Image</strong><br/>
-      Ruiqi Zhao, Yan Wang, C. Fabian Benitez-Quiroz, <u>Yaojie Liu</u>, Aleix M. Martinez<br/>
-      European Conference on Computer Vision Workshop (ECCVW'16), 2016<br/> 
-     [<a href="https://www.researchgate.net/publication/307513080_Fast_and_Precise_Face_Alignment_and_3D_Shape_Reconstruction_from_a_Single_2D_Image">PDF</a>]
-    </p>
-  </div>
-</div>
-
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="http://www.cse.msu.edu/~liuyaoj1/images/square/caption_inpaint.png">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>A Comparison of Image Inpainting Techniques</strong><br/>
-      <u>Yaojie Liu</u>, Chang Shu<br/>
-      Sixth International Conference on Graphic and Image Processing (ICGIP 2014), 2014<br/> 
-     [<a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/9443/1/A-comparison-of-image-inpainting-techniques/10.1117/12.2178820.full?SSO=1">Link</a>]
-    </p>
-  </div>
-</div>
-
-___
-
-<div class="row">
-  <div class="column left">
-    <img align="left" width="100%" src="http://www.cse.msu.edu/~liuyaoj1/images/square/caption_hand.png">  
-  </div>
-  <div class="column middle">&nbsp;</div>
-  <div class="column right">
-    <p>
-      <strong>Dynamic Gesture Localization and Recognition Algorithm Based on Skeletonization</strong><br/>
-      <u>Yaojie Liu</u>, Chang Shu, Zhizhong Fu<br/>
-      Electronic Science and Technology, 2014<br/> 
-     [<a href="http://en.cnki.com.cn/Article_en/CJFDTOTAL-DZKK201403005.htm">Link</a>]
-    </p>
-  </div>
-</div>
-
-
-<br/>
-
-Personal
-======
-I do snowboarding since 2014 and Brazilian Jiu-jitsu since 2013 (I'm a purple belt).<br/>
-I also love traveling, climbing, hiking and many other outdoor activities.<br/>
-I cook hometown food when I'm homesick.<br/>
-
-[Fun about CV/ML](https://yaojieliu.github.io/fun)
+<footer class="site-footer">
+  <span>© Yaojie Liu</span>
+  <span>Mountain View, CA</span>
+</footer>
