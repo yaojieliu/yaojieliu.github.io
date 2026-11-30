@@ -62,7 +62,7 @@ redirect_from:
     </div>
     <div class="spine-row">
       <div class="spine-label">Face &amp; Biometrics</div>
-      <div class="spine-value">Face Foundation Models · Presentation Attack Detection · On-Device Authentication</div>
+      <div class="spine-value">Face Foundation Models · Face Anti-spoofing · On-Device Authentication</div>
     </div>
     <div class="spine-row">
       <div class="spine-label">Robustness &amp; XAI</div>
@@ -77,6 +77,15 @@ redirect_from:
     <span class="section-note">* equal contribution · 3,900+ citations on <a href="https://scholar.google.com/citations?user=4YsfLPIAAAAJ&amp;hl=en">Google Scholar</a></span>
   </div>
   <div class="spine-grid pub-list">
+    <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub_waldo.png" alt="Four Tokens to Find Waldo teaser"></div>
+      <div>
+        <h3 class="pub-title">Four Tokens to Find Waldo: Steering Deterministic Visual Search in Frozen VLMs</h3>
+        <p class="pub-authors">Feng Wang*, <span class="me">Yaojie Liu</span>*, Zeeshan Hayder, Hieu Phan, Alan Yuille, Wen-Sheng Chu</p>
+        <p class="pub-venue">arXiv 2026</p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2611.35551">arXiv</a> / <a href="https://arxiv.org/pdf/2611.35551">PDF</a> / <a href="https://4twaldo.github.io/">Project</a></div>
+      </div>
+    </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub01.png" alt="AuditDM teaser"></div>
       <div>
