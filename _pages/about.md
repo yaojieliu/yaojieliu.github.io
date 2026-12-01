@@ -87,6 +87,15 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub_pro2.png" alt="Pro2 Agent teaser"></div>
+      <div>
+        <h3 class="pub-title">Pro<sup>2</sup> Agent: Scientific Problem Probing for Autonomous AI R&amp;D</h3>
+        <p class="pub-authors">Yixiong Chen, Liqian Peng, Tian Tan, Ziqian Lin, Blake Jianhang Chen, Chao Zhao, <span class="me">Yaojie Liu</span>, Alec Go, Alan Yuille</p>
+        <p class="pub-venue">arXiv 2026</p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2611.25357">arXiv</a> / <a href="https://arxiv.org/pdf/2611.25357">PDF</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub01.png" alt="AuditDM teaser"></div>
       <div>
         <h3 class="pub-title">Differences That Matter: Auditing Models for Capability Gap Discovery and Rectification</h3>
