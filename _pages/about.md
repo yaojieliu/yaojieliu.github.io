@@ -87,6 +87,15 @@ redirect_from:
       </div>
     </article>
     <article class="pub-row">
+      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub_rosetta.png" alt="Rosetta teaser"></div>
+      <div>
+        <h3 class="pub-title">Rosetta: Natural Language Readout of Vision Specialists</h3>
+        <p class="pub-authors">Zirui Zhang, Chengzhi Mao, Wen-Sheng Chu, <span class="me">Yaojie Liu</span>, Ahmed Abdelkader</p>
+        <p class="pub-venue">arXiv 2026</p>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2612.31730">arXiv</a> / <a href="https://arxiv.org/pdf/2612.31730">PDF</a> / <a href="https://rosetta-nlr.github.io/">Project</a></div>
+      </div>
+    </article>
+    <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub_pro2.png" alt="Pro2 Agent teaser"></div>
       <div>
         <h3 class="pub-title">Pro<sup>2</sup> Agent: Scientific Problem Probing for Autonomous AI R&amp;D</h3>
