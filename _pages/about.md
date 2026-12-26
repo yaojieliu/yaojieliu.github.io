@@ -34,7 +34,7 @@ redirect_from:
     </p>
     <div class="hero-bio">
       <p>I lead research and model launches at <strong>Google</strong> at the intersection of multimodal foundation models and biometric security, including shipping <strong>Class 3 Face Unlock</strong> across the <strong>Pixel 6–11</strong> ecosystem as well as authentication models for <strong>Android</strong> and <strong>YouTube User Verification</strong>.</p>
-      <p>Prior to Google, I received my Ph.D. in Computer Science from <a href="http://www.cse.msu.edu/">Michigan State University</a>, advised by <a href="http://www.cse.msu.edu/~liuxm/index2.html">Prof. Xiaoming Liu</a> at the <a href="http://cvlab.cse.msu.edu/">Computer Vision Lab</a>. Before that, I earned my M.S. from <a href="https://www.osu.edu/">The Ohio State University</a> (advised by <a href="https://scholar.google.com/citations?user=N2p527EAAAAJ&amp;hl=en">Prof. Aleix Martinez</a>) and my B.E. from <a href="https://www.uestc.edu.cn/">UESTC</a>.</p>
+      <p>Prior to Google, I received my Ph.D. in Computer Science from <a href="https://msu.edu/">Michigan State University</a>, advised by <a href="https://cs.unc.edu/person/xiaoming-liu/">Prof. Xiaoming Liu</a> at the <a href="https://cvlab.cs.unc.edu/">Computer Vision Lab</a>. Before that, I earned my M.S. from <a href="https://www.osu.edu/">The Ohio State University</a> (advised by <a href="https://scholar.google.com/citations?user=N2p527EAAAAJ&amp;hl=en">Prof. Aleix Martinez</a>) and my B.E. from <a href="https://www.uestc.edu.cn/">UESTC</a>.</p>
     </div>
     <div class="hero-links">
       <a href="mailto:yjliu0414@gmail.com">Email</a>
@@ -85,15 +85,26 @@ redirect_from:
         <p class="pub-venue">arXiv 2026</p>
         <div class="pub-links"><a href="https://arxiv.org/abs/2611.35551">arXiv</a> / <a href="https://arxiv.org/pdf/2611.35551">PDF</a> / <a href="https://4twaldo.github.io/">Project</a></div>
       </div>
+      <p class="pub-note">&ldquo;Instead of costly multi-turn exploration, we steer a frozen VLM to find tiny details in crowded scenes using just four learned tokens.&rdquo;</p>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub_rosetta.png" alt="Rosetta teaser"></div>
+      <div class="pub-thumb-wrap pub-compare" style="--pos: 50%;">
+        <img src="/images/thumbs/pub_rosetta_orig.jpg" alt="Original Eastern Dwarf Treefrog">
+        <img class="pub-compare-edit" src="/images/thumbs/pub_rosetta_edit.jpg" alt="Edited Red-eyed Treefrog">
+        <span class="pub-compare-badge" aria-hidden="true">
+          <svg class="pub-compare-logo" viewBox="0 0 64 64" width="12" height="12"><defs><rect id="rosetta-petal" x="26" y="2" width="12" height="25" rx="6"/></defs><g fill="#4950d9"><use href="#rosetta-petal"/><use href="#rosetta-petal" transform="rotate(45 32 32)"/><use href="#rosetta-petal" transform="rotate(90 32 32)"/><use href="#rosetta-petal" transform="rotate(135 32 32)"/></g><g fill="#159987"><use href="#rosetta-petal" transform="rotate(180 32 32)"/><use href="#rosetta-petal" transform="rotate(225 32 32)"/><use href="#rosetta-petal" transform="rotate(270 32 32)"/><use href="#rosetta-petal" transform="rotate(315 32 32)"/></g></svg>
+          <span>Rosetta</span>
+        </span>
+        <i class="pub-compare-handle" aria-hidden="true"></i>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare original and edited treefrog">
+      </div>
       <div>
         <h3 class="pub-title">Rosetta: Natural Language Readout of Vision Specialists</h3>
         <p class="pub-authors">Zirui Zhang, Chengzhi Mao, Wen-Sheng Chu, <span class="me">Yaojie Liu</span>, Ahmed Abdelkader</p>
         <p class="pub-venue">arXiv 2026</p>
         <div class="pub-links"><a href="https://arxiv.org/abs/2612.31730">arXiv</a> / <a href="https://arxiv.org/pdf/2612.31730">PDF</a> / <a href="https://rosetta-nlr.github.io/">Project</a></div>
       </div>
+      <p class="pub-note">&ldquo;Specialist vision models only output class labels, so we bridge their internal activations to a frozen VLM to explain decisions in plain language.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub_pro2.png" alt="Pro2 Agent teaser"></div>
@@ -103,6 +114,7 @@ redirect_from:
         <p class="pub-venue">arXiv 2026</p>
         <div class="pub-links"><a href="https://arxiv.org/abs/2611.25357">arXiv</a> / <a href="https://arxiv.org/pdf/2611.25357">PDF</a></div>
       </div>
+      <p class="pub-note">&ldquo;Rather than blindly editing code, this autonomous AI research agent maintains an explicit problem state to pinpoint bottlenecks and test targeted hypotheses.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub01.png" alt="AuditDM teaser"></div>
@@ -112,6 +124,7 @@ redirect_from:
         <p class="pub-venue">CVPR 2026 · <span class="pub-award">Highlight (Top 3%)</span></p>
         <div class="pub-links"><a href="https://arxiv.org/abs/2512.16921">PDF</a> / <a href="https://auditdm.github.io/">Project</a></div>
       </div>
+      <p class="pub-note">&ldquo;We train an auditor model to generate tricky counterfactual images where multimodal LLMs disagree, uncovering hidden failure modes and fixing them automatically.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub02.png" alt="SA-FAS teaser"></div>
@@ -121,15 +134,21 @@ redirect_from:
         <p class="pub-venue">CVPR 2023</p>
         <div class="pub-links"><a href="https://arxiv.org/abs/2303.13662">PDF</a> / <a href="https://github.com/sunyiyou/SAFAS">Code</a> / <a href="/images/22436.png">Poster</a></div>
       </div>
+      <p class="pub-note">&ldquo;Instead of erasing domain cues, we keep domains separable while aligning the live-to-spoof boundary so face anti-spoofing generalizes across unseen cameras.&rdquo;</p>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub03.png" alt="Blind Removal of Facial Foreign Shadows teaser"></div>
+      <div class="pub-thumb-wrap pub-hover-swap" tabindex="0" role="button" aria-label="Hover or tap to remove facial foreign shadows">
+        <img src="/images/thumbs/pub03_shadow.jpg" alt="Input faces with foreign shadows">
+        <img class="pub-hover-after" src="/images/thumbs/pub03_clean.jpg" alt="Faces with foreign shadows removed">
+        <span class="pub-hover-badge" aria-hidden="true">Hover</span>
+      </div>
       <div>
         <h3 class="pub-title">Blind Removal of Facial Foreign Shadows</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Andrew Hou*, Xinyu Huang, Liu Ren, Xiaoming Liu</p>
         <p class="pub-venue">BMVC 2022</p>
-        <div class="pub-links"><a href="http://cvlab.cse.msu.edu/pdfs/Liu_Hou_Huang_Ren_Liu_BMVC2022.pdf">PDF</a> / <a href="https://andrewhou1.github.io/SFW_video_BMVC2022_all.mp4">Demo 1</a> / <a href="https://andrewhou1.github.io/0088_video.mp4">Demo 2</a> / <a href="https://github.com/andrewhou1/BlindShadowRemoval">Code</a></div>
+        <div class="pub-links"><a href="https://cvlab.cs.unc.edu/pdfs/Liu_Hou_Huang_Ren_Liu_BMVC2022.pdf">PDF</a> / <a href="https://andrewhou1.github.io/SFW_video_BMVC2022_all.mp4">Demo 1</a> / <a href="https://andrewhou1.github.io/0088_video.mp4">Demo 2</a> / <a href="https://github.com/andrewhou1/BlindShadowRemoval">Code</a></div>
       </div>
+      <p class="pub-note">&ldquo;This work removes harsh shadows cast on faces by external objects in photos and videos through grayscale removal, colorization, and temporal frame sharing.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub04.png" alt="Multi-domain Learning for Updating Face Anti-spoofing Models teaser"></div>
@@ -137,8 +156,9 @@ redirect_from:
         <h3 class="pub-title">Multi-domain Learning for Updating Face Anti-spoofing Models</h3>
         <p class="pub-authors">Xiao Guo, <span class="me">Yaojie Liu</span>, Anil Jain, Xiaoming Liu</p>
         <p class="pub-venue">ECCV 2022 · <span class="pub-award">Oral (Top 2.7%)</span></p>
-        <div class="pub-links"><a href="http://cvlab.cse.msu.edu/pdfs/guo_liu_jain_liu_eccv2022.pdf">PDF</a> / <a href="http://cvlab.cse.msu.edu/pdfs/guo_liu_jain_liu_eccv2022_supp.pdf">Supp</a> / <a href="https://github.com/CHELSEA234/Multi-domain-learning-FAS">Code</a></div>
+        <div class="pub-links"><a href="https://arxiv.org/pdf/2208.11148">PDF</a> / <a href="https://cvlab.cs.unc.edu/pdfs/guo_liu_jain_liu_eccv2022_supp.pdf">Supp</a> / <a href="https://github.com/CHELSEA234/Multi-domain-learning-FAS">Code</a></div>
       </div>
+      <p class="pub-note">&ldquo;To update deployed face anti-spoofing models on new domains without forgetting old ones, we introduce a pixel-wise spoof region estimator and wrapper framework.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub05.png" alt="Adaptive Transformers for Robust Few-shot Cross-domain Face Anti-spoofing teaser"></div>
@@ -148,33 +168,58 @@ redirect_from:
         <p class="pub-venue">ECCV 2022</p>
         <div class="pub-links"><a href="https://arxiv.org/pdf/2203.12175.pdf">PDF</a> / <a href="https://github.com/hhsinping/few_shot_fas">Code</a></div>
       </div>
+      <p class="pub-note">&ldquo;We equip Vision Transformers with lightweight ensemble adapters so face anti-spoofing models adapt reliably to new sensors using only a few samples.&rdquo;</p>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub06.png" alt="PSCC-Net teaser"></div>
+      <div class="pub-thumb-wrap pub-compare" style="--pos: 50%;">
+        <img src="/images/thumbs/pub06_mask.jpg" alt="PSCC-Net predicted manipulation mask">
+        <img class="pub-compare-edit" src="/images/thumbs/pub06_forged.jpg" alt="Manipulated photo with spliced penguin">
+        <i class="pub-compare-handle" aria-hidden="true"></i>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare PSCC-Net localization mask and manipulated photo">
+      </div>
       <div>
         <h3 class="pub-title">PSCC-Net: Progressive Spatio-Channel Correlation Network for Image Manipulation Detection and Localization</h3>
         <p class="pub-authors">Xiaohong Liu, <span class="me">Yaojie Liu</span>, Jun Chen, Xiaoming Liu</p>
         <p class="pub-venue">IEEE TCSVT, 2022</p>
         <div class="pub-links"><a href="https://arxiv.org/pdf/2103.10596.pdf">PDF</a> / <a href="https://github.com/proteus1991/PSCC-Net">Code</a></div>
       </div>
+      <p class="pub-note">&ldquo;To spot forged or edited photos, PSCC-Net correlates features across spatial scales and channels to detect manipulations and pinpoint altered regions.&rdquo;</p>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub07.png" alt="Spoof Trace Disentanglement teaser"></div>
+      <div class="pub-thumb-wrap pub-diagram-compare">
+        <img src="/images/thumbs/pub07.png" alt="Spoof trace disentanglement diagram and makeup trace">
+        <div class="pub-face-compare face-left" style="--pos: 50%;">
+          <img src="/images/thumbs/pub07_spoof.png" alt="Makeup spoof input face">
+          <img class="pub-compare-edit" src="/images/thumbs/pub07_live.png" alt="Reconstructed live face">
+          <i class="pub-compare-handle" aria-hidden="true"></i>
+          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare makeup spoof input and reconstructed live face">
+        </div>
+      </div>
       <div>
         <h3 class="pub-title">Spoof Trace Disentanglement for Generic Face Anti-Spoofing</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>, Xiaoming Liu</p>
         <p class="pub-venue">IEEE TPAMI, 2022</p>
-        <div class="pub-links"><a href="https://arxiv.org/abs/2012.05185">PDF</a> / <a href="http://cvlab.cse.msu.edu/project-face-anti.html">Code</a></div>
+        <div class="pub-links"><a href="https://arxiv.org/abs/2012.05185">PDF</a> / <a href="https://cvlab.cs.unc.edu/project-face-anti.html">Code</a></div>
       </div>
+      <p class="pub-note">&ldquo;Extending our ECCV 2020 work, we introduce a more grounded trace formulation to handle complex attacks like masks and improve disentanglement quality.&rdquo;</p>
     </article>
     <article class="pub-row">
-      <div class="pub-thumb-wrap"><img src="/images/thumbs/pub08.png" alt="On Disentangling Spoof Traces teaser"></div>
+      <div class="pub-thumb-wrap pub-diagram-compare">
+        <img src="/images/thumbs/pub08.png" alt="Replay spoof input and disentangled spoof trace">
+        <div class="pub-face-compare face-left-half" style="--pos: 50%;">
+          <img src="/images/thumbs/pub08_spoof.png" alt="Replay spoof input face">
+          <img class="pub-compare-edit" src="/images/thumbs/pub08_live.png" alt="Reconstructed live face">
+          <i class="pub-compare-handle" aria-hidden="true"></i>
+          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare replay spoof input and reconstructed live face">
+        </div>
+      </div>
       <div>
         <h3 class="pub-title">On Disentangling Spoof Traces for Generic Face Anti-Spoofing</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>, Joel Stehouwer, Xiaoming Liu</p>
         <p class="pub-venue">ECCV 2020</p>
         <div class="pub-links"><a href="https://arxiv.org/pdf/2007.09273.pdf">PDF</a> / <a href="https://github.com/yaojieliu/ECCV20-STDN">Code</a></div>
       </div>
+      <p class="pub-note">&ldquo;Building on Face De-Spoofing, we shift focus to modeling interpretable spoof traces for visual explanations and realistic spoof synthesis.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub09.png" alt="Generic Object Sensor and Spoof Noise teaser"></div>
@@ -182,8 +227,9 @@ redirect_from:
         <h3 class="pub-title">Generic Object Sensor and Spoof Noise Classification, Modeling, and Synthesis</h3>
         <p class="pub-authors">Joel Stehouwer, Amin Jourabloo, <span class="me">Yaojie Liu</span>, Xiaoming Liu</p>
         <p class="pub-venue">CVPR 2020</p>
-        <div class="pub-links"><a href="http://cvlab.cse.msu.edu/pdfs/stehouwer_jourabloo_liu_liu_cvpr2020.pdf">PDF</a> / <a href="http://cvlab.cse.msu.edu/goset-generic-object-dataset.html">Dataset</a> / <a href="https://github.com/JStehouwer/GOAS_CVPR2020">Code</a></div>
+        <div class="pub-links"><a href="https://arxiv.org/pdf/2003.13043">PDF</a> / <a href="https://cvlab.cs.unc.edu/goset-generic-object-dataset.html">Dataset</a> / <a href="https://github.com/JStehouwer/GOAS_CVPR2020">Code</a></div>
       </div>
+      <p class="pub-note">&ldquo;Taking our de-spoofing idea beyond faces to everyday objects, we separate camera sensor and print/screen noise to catch spoofed photos.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub10.png" alt="Deep Tree Learning for Zero-shot Face Anti-Spoofing teaser"></div>
@@ -191,8 +237,9 @@ redirect_from:
         <h3 class="pub-title">Deep Tree Learning for Zero-shot Face Anti-Spoofing</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>, Joel Stehouwer, Amin Jourabloo, Xiaoming Liu</p>
         <p class="pub-venue">CVPR 2019 · <span class="pub-award">Oral (Top 5.6%), Best Paper Finalist (Top 0.9%)</span></p>
-        <div class="pub-links"><a href="https://arxiv.org/abs/1904.02860">PDF</a> / <a href="/files/cvpr19.pdf">Poster</a> / <a href="http://cvlab.cse.msu.edu/siw-m-spoof-in-the-wild-with-multiple-attacks-database.html">Dataset</a> / <a href="https://github.com/yaojieliu/CVPR2019-DeepTreeLearningForZeroShotFaceAntispoofing">Code</a></div>
+        <div class="pub-links"><a href="https://arxiv.org/abs/1904.02860">PDF</a> / <a href="/files/cvpr19.pdf">Poster</a> / <a href="https://cvlab.cs.unc.edu/siw-mv2-dataset.html">Dataset</a> / <a href="https://github.com/yaojieliu/CVPR2019-DeepTreeLearningForZeroShotFaceAntispoofing">Code</a></div>
       </div>
+      <p class="pub-note">&ldquo;To catch completely unseen attacks, we learn an unsupervised tree network that routes faces to similar spoof clusters and introduce a 13-attack benchmark.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub11.png" alt="Face De-Spoofing teaser"></div>
@@ -202,6 +249,7 @@ redirect_from:
         <p class="pub-venue">ECCV 2018</p>
         <div class="pub-links"><a href="https://arxiv.org/abs/1807.09968">PDF</a> / <a href="/files/eccv18.pdf">Poster</a> / <a href="https://github.com/yaojieliu/ECCV2018-FaceDeSpoofing">Code+Model</a></div>
       </div>
+      <p class="pub-note">&ldquo;Inspired by image denoising, this work proposes to reconstruct the live counterpart from a spoof face and use the leftover noise to detect attacks.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub12.png" alt="Learning Deep Models for Face Anti-Spoofing teaser"></div>
@@ -209,8 +257,9 @@ redirect_from:
         <h3 class="pub-title">Learning Deep Models for Face Anti-Spoofing: Binary or Auxiliary Supervision</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Amin Jourabloo*, Xiaoming Liu</p>
         <p class="pub-venue">CVPR 2018 · <span class="pub-award">CVPR Demo</span></p>
-        <div class="pub-links"><a href="https://arxiv.org/abs/1803.11097">PDF</a> / <a href="/files/cvpr18.pdf">Poster</a> / <a href="http://cvlab.cse.msu.edu/siw-spoof-in-the-wild-database.html">Dataset</a> / <a href="http://cvlab.cse.msu.edu/project-face-anti.html">Demo</a> / <a href="https://msutoday.msu.edu/feature/2018/unlocking-new-possibilities-for-biometrics">News</a></div>
+        <div class="pub-links"><a href="https://arxiv.org/abs/1803.11097">PDF</a> / <a href="/files/cvpr18.pdf">Poster</a> / <a href="https://cvlab.cs.unc.edu/siw-spoof-in-the-wild-database.html">Dataset</a> / <a href="https://cvlab.cs.unc.edu/project-face-anti.html">Demo</a> / <a href="https://msutoday.msu.edu/feature/2018/unlocking-new-possibilities-for-biometrics">News</a></div>
       </div>
+      <p class="pub-note">&ldquo;Binary labels alone overfit easily, so we supervise models with facial depth maps and heart-rate signals (rPPG) to learn generalizable liveness cues.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub13.png" alt="Dense Face Alignment teaser"></div>
@@ -220,6 +269,7 @@ redirect_from:
         <p class="pub-venue">ICCV Workshop (AMFG), 2017</p>
         <div class="pub-links"><a href="https://arxiv.org/abs/1709.01442">PDF</a> / <a href="/files/iccvw17.pdf">Poster</a> / <a href="https://github.com/yaojieliu/ICCVW2017-DenseFaceAlignment">Code</a> / <a href="https://youtu.be/GjwpvHKHf9U">Demo</a></div>
       </div>
+      <p class="pub-note">&ldquo;Rather than predicting sparse landmarks, we train a CNN across mixed-markup datasets to align dense 3D face geometry even under large head poses.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub14.png" alt="Face Anti-Spoofing Using Patch and Depth-Based CNNs teaser"></div>
@@ -227,8 +277,9 @@ redirect_from:
         <h3 class="pub-title">Face Anti-Spoofing Using Patch and Depth-Based CNNs</h3>
         <p class="pub-authors"><span class="me">Yaojie Liu</span>*, Yousef Atoum*, Amin Jourabloo*, Xiaoming Liu</p>
         <p class="pub-venue">IJCB 2017</p>
-        <div class="pub-links"><a href="http://cvlab.cse.msu.edu/pdfs/FaceAntiSpoofingUsingPatchandDepthBasedCNNs.pdf">PDF</a> / <a href="/files/ijcb17.pdf">Poster</a></div>
+        <div class="pub-links"><a href="https://cvlab.cs.unc.edu/pdfs/FaceAntiSpoofingUsingPatchandDepthBasedCNNs.pdf">PDF</a> / <a href="/files/ijcb17.pdf">Poster</a></div>
       </div>
+      <p class="pub-note">&ldquo;We combine a local patch CNN for spoof textures with a holistic depth CNN to verify whether a face has true 3D structure.&rdquo;</p>
     </article>
     <article class="pub-row">
       <div class="pub-thumb-wrap"><img src="/images/thumbs/pub15.png" alt="Fast and Precise Face Alignment teaser"></div>
@@ -238,6 +289,7 @@ redirect_from:
         <p class="pub-venue">ECCV Workshop, 2016</p>
         <div class="pub-links"><a href="https://www.researchgate.net/publication/307513080_Fast_and_Precise_Face_Alignment_and_3D_Shape_Reconstruction_from_a_Single_2D_Image">PDF</a></div>
       </div>
+      <p class="pub-note">&ldquo;This work jointly aligns facial landmarks and reconstructs dense 3D face shapes from a single 2D photo, even under challenging poses and expressions.&rdquo;</p>
     </article>
   </div>
 </section>
